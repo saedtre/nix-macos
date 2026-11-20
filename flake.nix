@@ -50,15 +50,12 @@
             pkgs.ollama
             pkgs.claude-code
             pkgs.python3
-            pkgs.opencode
             pkgs.uv
             pkgs.codex
             pkgs.syncthing
             pkgs.tree
-            pkgs.librewolf
             pkgs.inetutils
             pkgs.fastfetch
-            pkgs.cowsay
             pkgs.semgrep
             pkgs.docker
             pkgs.docker-compose
