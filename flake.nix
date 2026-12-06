@@ -12,9 +12,13 @@
       url = "github:vllm-project/vllm-metal";
       flake = false;
     };
+    omlx = {
+      url = "github:jundot/omlx";
+      flake = false;
+    };
   };
 
-  outputs = inputs@{ self, nix-darwin, nixpkgs, nix-homebrew, home-manager, vllm-metal }:
+  outputs = inputs@{ self, nix-darwin, nixpkgs, nix-homebrew, home-manager, vllm-metal, omlx }:
     let
       configuration = { pkgs, config, ... }: {
         # List packages installed in system profile. To search by name, run:
@@ -61,6 +65,10 @@
             pkgs.docker-compose
             pkgs.colima
             pkgs.vscode
+            pkgs.universal-ctags
+            pkgs.ninja
+            pkgs.ansible
+            pkgs.btop
           ];
 
         # Point the docker CLI at the colima-managed daemon (see launchd agent below).
@@ -112,7 +120,10 @@
           };
         };
 
-        # Docker daemon runs inside a colima Linux VM, started at login and kept alive.
+        # Docker daemon runs inside a colima Linux VM. Started on demand (not at
+        # login) to leave unified memory for oMLX:
+        #   launchctl kickstart gui/$(id -u)/org.nixos.colima   # start
+        #   colima stop                                          # stop
         launchd.user.agents.colima = {
           serviceConfig = {
             ProgramArguments = [
@@ -130,8 +141,9 @@
               HOME = "/Users/sam";
               PATH = "${pkgs.docker}/bin:/usr/bin:/bin:/usr/sbin:/sbin";
             };
-            KeepAlive = true;
-            RunAtLoad = true;
+            # KeepAlive = true would also start it at load, so it's off too.
+            KeepAlive = false;
+            RunAtLoad = false;
             ProcessType = "Background";
             StandardOutPath = "/tmp/colima.log";
             StandardErrorPath = "/tmp/colima.err.log";
@@ -158,6 +170,7 @@
       darwinConfigurations."MacBook-Pro" = nix-darwin.lib.darwinSystem {
         modules = [ 
           configuration
+          ./modules/omlx.nix
           nix-homebrew.darwinModules.nix-homebrew
           home-manager.darwinModules.home-manager
           {
@@ -183,6 +196,7 @@
 
               taps = {
                 "vllm-project/homebrew-vllm-metal" = vllm-metal;
+                "jundot/homebrew-omlx" = omlx;
               };
             };
           }
