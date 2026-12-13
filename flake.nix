@@ -69,6 +69,7 @@
             pkgs.ninja
             pkgs.ansible
             pkgs.btop
+            pkgs.qemu
           ];
 
         # Point the docker CLI at the colima-managed daemon (see launchd agent below).
