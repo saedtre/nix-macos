@@ -82,6 +82,8 @@
             "cmake"
             "pkg-config"
             "qemu"
+            "llvm"
+            "lld"
           ];
 
           casks = [
