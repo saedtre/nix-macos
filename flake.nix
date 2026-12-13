@@ -69,7 +69,6 @@
             pkgs.ninja
             pkgs.ansible
             pkgs.btop
-            pkgs.qemu
           ];
 
         # Point the docker CLI at the colima-managed daemon (see launchd agent below).
@@ -82,6 +81,7 @@
             "vllm-project/vllm-metal/vllm-metal"
             "cmake"
             "pkg-config"
+            "qemu"
           ];
 
           casks = [
