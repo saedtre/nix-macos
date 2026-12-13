@@ -24,11 +24,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
@@ -44,11 +44,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796523853,
-        "narHash": "sha256-us7bWsz1Qd5gEaOZJKHCq27pdTbzyeg4hspXWum5Jhs=",
+        "lastModified": 1796591634,
+        "narHash": "sha256-IZQXVfDEH3uBVS77qbAltNd0Fjx832dkcCbbWFV4M3w=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "63721512e2c96f940a270931d83ed79cc5e57497",
+        "rev": "47d60cdb05938286ffaa99a5a8bdb88fff23b983",
         "type": "github"
       },
       "original": {
@@ -78,11 +78,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796122893,
-        "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
+        "lastModified": 1796307004,
+        "narHash": "sha256-sIqF3AGEo0BfrfsKxVQ5jdtEAwMInffjfJ5QCdL83lw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
         "type": "github"
       },
       "original": {
@@ -95,11 +95,11 @@
     "omlx": {
       "flake": false,
       "locked": {
-        "lastModified": 1796551930,
-        "narHash": "sha256-pkXBmNXlXCuAVJ3rEj5rqR1LU6yD7bx4o6xUfRphM/s=",
+        "lastModified": 1796720448,
+        "narHash": "sha256-/pjLthGu+goX+2X1i0yCbAng1/HAjwlxxbONoSGMJ6g=",
         "owner": "jundot",
         "repo": "omlx",
-        "rev": "4fb81c921ea520b6187284792a60370288ccfaa2",
+        "rev": "8afab1cf8927a5cfc965b9f1b5e5c0efc3bcbcb0",
         "type": "github"
       },
       "original": {
@@ -121,11 +121,11 @@
     "vllm-metal": {
       "flake": false,
       "locked": {
-        "lastModified": 1796484513,
-        "narHash": "sha256-dmpWJeqfpwr1igqfal9vSZys6/t1AgWIrl0cAV23mlg=",
+        "lastModified": 1796725527,
+        "narHash": "sha256-n6MAZOE8JRkmCzi+rTDccjJ3VwO11AdphNIshbjZaVw=",
         "owner": "vllm-project",
         "repo": "vllm-metal",
-        "rev": "576f9b226ea9aa8f0fe51887b5a08c503f0fc6be",
+        "rev": "1c8a5d74e26045f4a55b881a8d2b0c6a5730cf6a",
         "type": "github"
       },
       "original": {
